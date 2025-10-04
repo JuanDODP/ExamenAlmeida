@@ -1,0 +1,43 @@
+/* Barra de navegación */
+.navbar {
+  background-color: #2f78c1;
+  padding: 0.5rem 1rem;
+  color: rgb(254, 235, 235);
+}
+
+/* Contenedor interno flex */
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-decoration: none;
+  color: white;
+}
+
+/* Lista de enlaces */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+/* Enlaces */
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+/* Efecto hover */
+.nav-links li a:hover {
+  color: #f39c12;
+}
